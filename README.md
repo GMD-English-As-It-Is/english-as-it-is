@@ -69,6 +69,7 @@ Food words, a/an and some, on/off, present tense to be, and How much?
 
 - Wordlist: [lessons/03-food/wordlist.md](lessons/03-food/wordlist.md)
 - Audio: [lessons/03-food/audio/](lessons/03-food/audio/) — 55 recorded clips, one per word and question.
+- Interactive workbook: https://muse.ai/s/food-lesson-3-workbook-ra6xmxzxa4xdxqpxx/NdXSL_n2Cza5c-vRJXJw6Z67xMaPi0sSPmqIwgKX7yo
 
 ## Lesson 4 — World
 
@@ -76,6 +77,7 @@ The world, the, in/out of, only, to/from, between, past tense to be, much/many, 
 
 - Wordlist: [lessons/04-world/wordlist.md](lessons/04-world/wordlist.md)
 - Audio: [lessons/04-world/audio/](lessons/04-world/audio/) — 46 recorded clips, one per word and question.
+- Interactive workbook: https://muse.ai/s/world-lesson-4-workbook-xjxe6xmxzxcxwxr2xdx0/PjDePl0kWnwVNI4BESMZ5Qgnz9AKA49PNhFK8kId_FA
 
 ## Lesson 5 — School
 
@@ -83,6 +85,7 @@ School words, about/with/without/for/at, prepositions, future tense to be, who/w
 
 - Wordlist: [lessons/05-school/wordlist.md](lessons/05-school/wordlist.md)
 - Audio: [lessons/05-school/audio/](lessons/05-school/audio/) — 55 recorded clips, one per word and question.
+- Interactive workbook: https://muse.ai/s/school-lesson-5-workbook-xga6xmxzzxuuszm/SklR_emH56yhX-8e0Bm9_07H2CBVUrNHhIABc8NXO9s
 
 ## Structure
 
@@ -111,7 +114,7 @@ english-as-it-is/
       audio/         # 55 recorded MP3 clips
 ```
 
-Each lesson folder will later also hold its interactive workbook.
+Each lesson folder also holds its interactive workbook, linked above.
 
 ## How this project started
 

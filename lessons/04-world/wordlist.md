@@ -298,4 +298,10 @@ in is normally inside something.
 11. Were they from Africa? — Yes, they were. / No, they were not.
 12. Is it very dry in August? — Yes, it is. / No, it was not.
 
+## Interactive workbook
+
+The interactive version of this lesson — with picture flashcards, tap-to-listen pronunciation, and 84 auto-graded questions — is the World Lesson 4 Workbook website:
+
+https://muse.ai/s/world-lesson-4-workbook-xjxe6xmxzxcxwxr2xdx0/PjDePl0kWnwVNI4BESMZ5Qgnz9AKA49PNhFK8kId_FA
+
 Source: Lesson 4 — WORLD, Lane's English as a Second Language, Book 1, by Richard R. Lane, Ph.D. (78-page PDF supplied by the teacher, `lane-s-english-lane-s-esl-online-books_0_dgu9.pdf`).
