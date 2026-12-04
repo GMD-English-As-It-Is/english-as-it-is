@@ -361,3 +361,11 @@ The interactive version of this lesson — with picture flashcards, tap-to-liste
 https://muse.ai/s/school-lesson-5-workbook-xga6xmxzzxuuszm/SklR_emH56yhX-8e0Bm9_07H2CBVUrNHhIABc8NXO9s
 
 Source: Lesson 5 — SCHOOL, Lane's English as a Second Language, Book 1, by Richard R. Lane, Ph.D. (78-page PDF supplied by the teacher, `lane-s-english-lane-s-esl-online-books_0_dgu9.pdf`).
+
+## Quick quiz — try it here
+
+Tap an answer. You get your score right away. For the full workbook with pictures and audio, see the link at the top of this lesson.
+
+<div class="lesson-quiz" data-questions='[{"q": "This book is ___ English.", "options": ["about", "for"], "answer": 0, "why": "This book is about English."}, {"q": "This paper is ___ your friend, Mary.", "options": ["for", "about"], "answer": 0, "why": "This paper is for your friend, Mary."}, {"q": "My friends were ___ school at 8:00.", "options": ["at", "on"], "answer": 0, "why": "My friends were at school at 8:00."}, {"q": "I ___ be here at 8:00 tomorrow morning.", "options": ["will", "was"], "answer": 0, "why": "Tomorrow: I will be here."}, {"q": "He ___ be at the city library on Thursday.", "options": ["will", "was"], "answer": 0, "why": "Thursday, in the future: He will be there."}, {"q": "Who ___ your mathematics teacher?", "options": ["is", "are"], "answer": 0, "why": "Who is your mathematics teacher?", "audio": "audio/who-is-your-mathematics-teacher.mp3"}, {"q": "Why are those questions on the blackboard? — ___ they are today’s test questions.", "options": ["Because", "When"], "answer": 0, "why": "Because they are today’s test questions.", "audio": "audio/why-are-those-questions-on-the-blackboard.mp3"}, {"q": "Is there ___ sugar?", "options": ["any", "some"], "answer": 0, "why": "any in a question: Is there any sugar?", "audio": "audio/is-there-any-sugar.mp3"}, {"q": "There is ___ coffee.", "options": ["some", "any"], "answer": 0, "why": "some in a positive sentence: There is some coffee."}, {"q": "How many students are with the teacher? — There are ___ students with the teacher.", "options": ["a few", "no"], "answer": 0, "why": "From the book: There are a few students with the teacher."}]'></div>
+
+<script src="../../assets/quiz.js"></script>

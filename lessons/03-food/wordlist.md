@@ -248,3 +248,11 @@ The interactive version of this lesson — with picture flashcards, tap-to-liste
 https://muse.ai/s/food-lesson-3-workbook-ra6xmxzxa4xdxqpxx/NdXSL_n2Cza5c-vRJXJw6Z67xMaPi0sSPmqIwgKX7yo
 
 Source: Lesson 3 — FOOD, Lane's English as a Second Language, Book 1, by Richard R. Lane, Ph.D. (78-page PDF supplied by the teacher, `lane-s-english-lane-s-esl-online-books_0_dgu9.pdf`).
+
+## Quick quiz — try it here
+
+Tap an answer. You get your score right away. For the full workbook with pictures and audio, see the link at the top of this lesson.
+
+<div class="lesson-quiz" data-questions='[{"q": "___ apple.", "options": ["a", "an"], "answer": 1, "why": "an before a vowel sound.", "audio": "audio/apple.mp3"}, {"q": "___ egg.", "options": ["a", "an"], "answer": 1, "why": "an before a vowel sound.", "audio": "audio/egg.mp3"}, {"q": "___ pie.", "options": ["a", "an"], "answer": 0, "why": "a before a consonant sound.", "audio": "audio/pie.mp3"}, {"q": "This is bread. This is ___ bread.", "options": ["some", "a"], "answer": 0, "why": "Bread cannot be counted, so we say some bread."}, {"q": "I ___ happy.", "options": ["am", "is", "are"], "answer": 0, "why": "I am."}, {"q": "He ___ sad.", "options": ["am", "is", "are"], "answer": 1, "why": "He is."}, {"q": "They ___ too good.", "options": ["is", "are"], "answer": 1, "why": "They are."}, {"q": "How much is pepper cheese? — Pepper cheese is ___.", "options": ["$1.00", "$2.00"], "answer": 0, "why": "From the book: pepper cheese is $1.00."}, {"q": "How much are these green beans? — Those green beans are ___.", "options": ["$.55", "$.45"], "answer": 0, "why": "From the book: green beans are $.55."}, {"q": "Some butter is ___ my bread.", "options": ["on", "off"], "answer": 0, "why": "on = on a surface: butter is on my bread."}]'></div>
+
+<script src="../../assets/quiz.js"></script>

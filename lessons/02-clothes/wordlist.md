@@ -254,4 +254,18 @@ my, your, his, her, its, our, their
 11. Are these pants or are these pajamas?
 12. Are these glasses or are these clothes?
 
+## Interactive workbook
+
+The interactive version of this lesson — with picture flashcards, tap-to-listen pronunciation, and 74 auto-graded questions — is the Clothes Lesson 2 Workbook website:
+
+https://muse.ai/s/clothes-lesson-2-workbook-sf6xjgxlxpxfm2xw/EPp8vrZYefornaot9EgbtVP67L8I-ZMfnrXus0L-AQ0
+
 Source: Lesson 2 — CLOTHES, Lane's English as a Second Language, Book 1, by Richard R. Lane, Ph.D. (78-page PDF supplied by the teacher, `lane-s-english-lane-s-esl-online-books_0_dgu9.pdf`).
+
+## Quick quiz — try it here
+
+Tap an answer. You get your score right away. For the full workbook with pictures and audio, see the link at the top of this lesson.
+
+<div class="lesson-quiz" data-questions='[{"q": "___ hat.", "options": ["a", "an"], "answer": 0, "why": "a before a consonant sound.", "audio": "audio/hat.mp3"}, {"q": "___ umbrella.", "options": ["a", "an"], "answer": 1, "why": "an before a vowel sound."}, {"q": "___ is a shirt.", "options": ["This", "These"], "answer": 0, "why": "One shirt, close to you: This is."}, {"q": "___ are shoes.", "options": ["This", "These"], "answer": 1, "why": "More than one: These are."}, {"q": "___ this a coat?", "options": ["Is", "Are"], "answer": 0, "why": "One coat: Is this a coat?", "audio": "audio/is-this-a-coat.mp3"}, {"q": "___ those pants?", "options": ["Is", "Are"], "answer": 1, "why": "Pants are plural: Are those pants?"}, {"q": "That is ___ gray coat.", "options": ["my", "I"], "answer": 0, "why": "my shows it is yours: my gray coat."}, {"q": "Whose comb is this? — That is ___ comb.", "options": ["Andrew’s", "Andrew"], "answer": 0, "why": "Andrew’s = the comb belongs to Andrew."}, {"q": "Is this coat long or short? — That coat is ___.", "options": ["long", "short"], "answer": 0, "why": "From the book: That coat is long."}, {"q": "This is John’s new suit. The suit is ___.", "options": ["John’s", "Johns"], "answer": 0, "why": "’s shows it belongs to John."}]'></div>
+
+<script src="../../assets/quiz.js"></script>
