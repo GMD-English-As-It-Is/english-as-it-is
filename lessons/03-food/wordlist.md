@@ -133,6 +133,12 @@ To give the idea of only part of a thing we put some before the thing.
 - This is cheese. — This is some cheese.
 - This is money. — This is some money.
 
+## Grammar legend
+
+![A or some — one pie, some sugar](../../assets/legends/lesson-3-some.webp)
+
+*A* is one thing you can count. *Some* is part of a thing you cannot count.
+
 ## on / off
 
 on normally has relation to a surface.

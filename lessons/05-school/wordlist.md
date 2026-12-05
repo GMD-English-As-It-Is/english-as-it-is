@@ -185,6 +185,12 @@ about, at, between, of, for, on, off, to, from, in, out of, with, without
 24. Whose English language books were these? — Whose English language books will these be?
 25. How sure were you about your answer? — How sure will you be about your answer?
 
+## Grammar legend
+
+![Was, am, will be — yesterday, today, tomorrow](../../assets/legends/lesson-5-was-am-will-be.webp)
+
+*Was* is yesterday. *Am* is today. *Will be* is tomorrow.
+
 ## Time
 
 - Yesterday / Today / Tomorrow

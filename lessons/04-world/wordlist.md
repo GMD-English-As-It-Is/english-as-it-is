@@ -204,6 +204,12 @@ in is normally inside something.
 - This is a map of not only West Europe, but also East Europe.
 - These apples are not only fresh, but also sweet.
 
+## Grammar legend
+
+![Close to or far from](../../assets/legends/lesson-4-close-far.webp)
+
+New York is **close to** Washington, D.C. New York is **far from** Los Angeles.
+
 ## Where...? / Many... / Much...
 
 - What is Tokyo? — It is a big city. Where is it? — Tokyo is in Japan.

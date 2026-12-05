@@ -74,6 +74,12 @@ Put **an** before a word if the first letter is a vowel: a, e, i, o, u.
 
 an arm, an ear, an island, an orange, an umbrella
 
+## Grammar legend
+
+![A or an — a nose, an arm](../../assets/legends/lesson-1-a-an.webp)
+
+*Use **a** before a consonant sound and **an** before a vowel sound.*
+
 ## Singular / Plural
 
 Plural shows many. It is normally made by putting an **s** at the end of a word.

@@ -98,6 +98,14 @@ That is singular and those are plural. They show that the things are far from th
 - That is a glove. Those are gloves.
 - That is an umbrella. Those are umbrellas.
 
+## Grammar legend
+
+![This and that — near and far](../../assets/legends/lesson-2-this-that.webp)
+
+![These and those — near and far](../../assets/legends/lesson-2-these-those.webp)
+
+*This* and *these* are close to you. *That* and *those* are far from you.
+
 ## Questions: to be
 
 - That is a hat. — Is that a hat?
