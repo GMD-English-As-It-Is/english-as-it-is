@@ -1,8 +1,14 @@
 # _config.yml — the whole change
 title: English as it is
-description: Free English lessons with audio and workbooks — Aprender • Crear • Crecer
+description: Free English lessons with audio and workbooks — learn English free, self-paced. ESL for beginners (A1–A2) from Galimari Digital, GMD English As It Is. Aprender • Crear • Crecer
 remote_theme: just-the-docs/just-the-docs
 ga_tracking: G-QVXN96W58G
 plugins:
   - jekyll-remote-theme
   - jekyll-sitemap
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/banner.webp

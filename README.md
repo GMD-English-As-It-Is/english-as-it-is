@@ -39,6 +39,11 @@ Prices are in Mexican pesos for learners in Mexico. Outside Mexico, pay the equi
 
 See [MEMBERSHIP.md](MEMBERSHIP.md) for everything included, or join on Ko-fi: https://ko-fi.com/gmdenglishasitis
 
+## Find Galimari Digital
+
+- Instagram: [@galimaridigital](https://www.instagram.com/galimaridigital)
+- Facebook: [galimaridigital.click (@gmdedu)](https://facebook.com/gmdedu)
+
 ## Lessons
 
 | Lesson | Topic | Wordlist |
