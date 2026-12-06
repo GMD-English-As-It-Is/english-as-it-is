@@ -1,5 +1,5 @@
 ---
-layout: home
+layout: default
 title: English as it is
 nav_order: 1
 permalink: /
