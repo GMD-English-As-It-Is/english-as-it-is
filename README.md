@@ -12,6 +12,50 @@ Free, self-paced ESL wordlist lessons. Learn by doing, like freeCodeCamp for Eng
 
 This project is named for my daughters, Galilea and Maria Jose — Galimari Digital. Aprender • Crear • Crecer.
 
+<div id="lesson-search" style="margin: 1.2em 0 0.4em 0;">
+<input id="lesson-search-input" type="search" placeholder="Search the lessons…" aria-label="Search the lessons" style="width: 100%; max-width: 560px; padding: 12px 14px; font-size: 1.05em; border: 1px solid #cccccc; border-radius: 6px;" />
+<p id="lesson-search-hint" style="margin: 0.5em 0 0 0; color: #666666;">Try: body, clothes, food, world, school — or a word like “hat” or “was”.</p>
+<ul id="lesson-search-results" style="list-style: none; padding-left: 0; margin: 0.6em 0 0 0;"></ul>
+</div>
+<script>
+(function () {
+  var input = document.getElementById('lesson-search-input');
+  var hint = document.getElementById('lesson-search-hint');
+  var results = document.getElementById('lesson-search-results');
+  var pages = [
+    { title: 'Lesson 1 — Body', url: 'lessons/01-body/wordlist.html', text: '36 body words, a, an, singular and plural, this is, these are, nose, arm, head, hand' },
+    { title: 'Lesson 2 — Clothes', url: 'lessons/02-clothes/wordlist.html', text: '30 clothes words, this, that, these, those, whose, shirt, coat, shoes, pants, hat' },
+    { title: 'Lesson 3 — Food', url: 'lessons/03-food/wordlist.html', text: 'food words, a, an, some, how much, pie, sugar, apple, cake, bread' },
+    { title: 'Lesson 4 — World', url: 'lessons/04-world/wordlist.html', text: 'the world, close to, far from, new york, washington, los angeles, what time is it, clock' },
+    { title: 'Lesson 5 — School', url: 'lessons/05-school/wordlist.html', text: 'school words, was, am, will be, yesterday, today, tomorrow, teacher, mathematics' },
+    { title: 'Become a member', url: 'MEMBERSHIP.html', text: 'membership, supporter, conversation club, 1-on-1, prices, ko-fi' },
+    { title: 'How this project started', url: 'HISTORY.html', text: 'history, about, how it started' }
+  ];
+  function search(q) {
+    q = q.trim().toLowerCase();
+    results.innerHTML = '';
+    if (!q) { hint.style.display = ''; return; }
+    hint.style.display = 'none';
+    var found = pages.filter(function (p) {
+      return (p.title + ' ' + p.text).toLowerCase().indexOf(q) !== -1;
+    });
+    if (!found.length) {
+      results.innerHTML = '<li>No lessons match that — try “food” or “clothes”.</li>';
+      return;
+    }
+    found.forEach(function (p) {
+      var li = document.createElement('li');
+      var a = document.createElement('a');
+      a.href = p.url;
+      a.textContent = p.title;
+      li.appendChild(a);
+      results.appendChild(li);
+    });
+  }
+  input.addEventListener('input', function () { search(input.value); });
+})();
+</script>
+
 ## How it works
 
 - No long lectures.
