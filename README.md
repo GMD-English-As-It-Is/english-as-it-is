@@ -43,6 +43,7 @@ See [MEMBERSHIP.md](MEMBERSHIP.md) for everything included, or join on Ko-fi: ht
 
 - Instagram: [@galimaridigital](https://www.instagram.com/galimaridigital)
 - Facebook: [galimaridigital.click (@gmdedu)](https://facebook.com/gmdedu)
+- Google: [Gali Mari Digital on Google](https://posts.gle/vnBezFoMqtNU7RcF7)
 
 ## Lessons
 
