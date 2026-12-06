@@ -40,7 +40,7 @@ See [MEMBERSHIP.md](MEMBERSHIP.md) for everything included, or join on Ko-fi: ht
 ## Find Galimari Digital
 
 - Instagram: [@galimaridigital](https://www.instagram.com/galimaridigital)
-- Facebook: [galimaridigital.click (@gmdedu)](https://facebook.com/gmdedu)
+- Facebook: [@gmdedu](https://facebook.com/gmdedu)
 - Google: [Gali Mari Digital on Google](https://posts.gle/vnBezFoMqtNU7RcF7)
 
 ## Lessons
