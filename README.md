@@ -12,11 +12,9 @@ Free, self-paced ESL wordlist lessons. Learn by doing, like freeCodeCamp for Eng
 
 This project is named for my daughters, Galilea and Maria Jose — Galimari Digital. Aprender • Crear • Crecer.
 
-Also known as GMD English As It Is (Gali Mari Digital), this is a free English course from Galimari Digital. Learn English online at [galimaridigital.click](https://galimaridigital.click).
-
 ## How it works
 
-- Free, self-paced, and learn by doing. No long lectures.
+- No long lectures.
 - Each lesson is a wordlist, with fill-in-the-blanks practice and an interactive workbook.
 - Short challenges, instant feedback, and repetition to make the words stick.
 - Work through the lessons in order. No electives, no guesswork.
