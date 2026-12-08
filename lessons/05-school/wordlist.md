@@ -183,6 +183,8 @@ about, at, between, of, for, on, off, to, from, in, out of, with, without
 22. Where were your pen and pencil? — Where will your pen and pencil be?
 23. Why were your things on my table? — Why will your things be on my table?
 24. Whose English language books were these? — Whose English language books will these be?
+
+> **Teacher's note:** Two answers in this list are printed in Lane's book exactly as shown, but they contain slips. **#6** — the correct future is "It will be out of my hands in April" (the book prints "will not be"). **#8** — the subject stays the same: "You will be there without any friends" (the book prints "They will be"). The lines above are kept as printed; remember the correct forms.
 25. How sure were you about your answer? — How sure will you be about your answer?
 
 ## Grammar legend
