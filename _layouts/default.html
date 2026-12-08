@@ -15,6 +15,12 @@
       .site-nav-links { list-style: none; margin: 0 auto; padding: 0 5rem; max-width: 64rem; display: flex; flex-wrap: wrap; }
       .site-nav-links li a { display: block; padding: 0.7rem 1rem; color: #157878; text-decoration: none; font-weight: 700; }
       .site-nav-links li a:hover { background: #f3f6fa; text-decoration: underline; }
+      .site-nav-search { margin-left: auto; position: relative; display: flex; align-items: center; padding: 0.35rem 0; }
+      .site-nav-search input { width: 220px; padding: 0.45rem 0.7rem; font-size: 0.95rem; border: 1px solid #dce6f0; border-radius: 6px; }
+      .site-nav-search-results { display: none; position: absolute; top: 100%; right: 0; width: 320px; max-width: 90vw; list-style: none; margin: 0; padding: 0.4rem 0; background: #ffffff; border: 1px solid #dce6f0; border-radius: 6px; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12); z-index: 20; }
+      .site-nav-search-results.show { display: block; }
+      .site-nav-search-results li a { padding: 0.5rem 0.9rem; }
+      .site-nav-search-results li.no-match { padding: 0.5rem 0.9rem; color: #606c71; }
       .site-nav-toggle { display: none; width: 100%; padding: 0.7rem 1rem; background: #ffffff; border: none; border-bottom: 1px solid #dce6f0; color: #157878; font-size: 1rem; font-weight: 700; text-align: left; cursor: pointer; }
       .main-content { padding-top: 1rem; }
       @media screen and (max-width: 64em) {
@@ -24,6 +30,9 @@
         .site-nav-toggle { display: block; }
         .site-nav-links { display: none; flex-direction: column; padding: 0; }
         .site-nav-links.open { display: flex; }
+        .site-nav-search { margin-left: 0; display: block; width: 100%; padding: 0.5rem 1rem; }
+        .site-nav-search input { width: 100%; }
+        .site-nav-search-results { position: static; width: 100%; max-width: none; border: none; box-shadow: none; }
       }
     </style>
   </head>
@@ -52,6 +61,10 @@
         <li><a href="{{ '/lessons/04-world/wordlist.html' | relative_url }}">Lesson 4 — World</a></li>
         <li><a href="{{ '/lessons/05-school/wordlist.html' | relative_url }}">Lesson 5 — School</a></li>
         <li><a href="{{ '/MEMBERSHIP.html' | relative_url }}">Become a member</a></li>
+        <li class="site-nav-search">
+          <input id="site-nav-search-input" type="search" placeholder="Search the lessons…" aria-label="Search the lessons" />
+          <ul id="site-nav-search-results" class="site-nav-search-results"></ul>
+        </li>
       </ul>
     </nav>
 
@@ -73,6 +86,46 @@
         btn.addEventListener('click', function () {
           var open = links.classList.toggle('open');
           btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+      })();
+      (function () {
+        var input = document.getElementById('site-nav-search-input');
+        var results = document.getElementById('site-nav-search-results');
+        if (!input || !results) return;
+        var pages = [
+          { title: 'Lesson 1 — Body', url: '{{ '/lessons/01-body/wordlist.html' | relative_url }}', text: '36 body words, a, an, singular and plural, this is, these are, nose, arm, head, hand' },
+          { title: 'Lesson 2 — Clothes', url: '{{ '/lessons/02-clothes/wordlist.html' | relative_url }}', text: '30 clothes words, this, that, these, those, whose, shirt, coat, shoes, pants, hat' },
+          { title: 'Lesson 3 — Food', url: '{{ '/lessons/03-food/wordlist.html' | relative_url }}', text: 'food words, a, an, some, how much, pie, sugar, apple, cake, bread' },
+          { title: 'Lesson 4 — World', url: '{{ '/lessons/04-world/wordlist.html' | relative_url }}', text: 'the world, close to, far from, new york, washington, los angeles, what time is it, clock' },
+          { title: 'Lesson 5 — School', url: '{{ '/lessons/05-school/wordlist.html' | relative_url }}', text: 'school words, was, am, will be, yesterday, today, tomorrow, teacher, mathematics' },
+          { title: 'Become a member', url: '{{ '/MEMBERSHIP.html' | relative_url }}', text: 'membership, supporter, conversation club, 1-on-1, prices, ko-fi' },
+          { title: 'How this project started', url: '{{ '/HISTORY.html' | relative_url }}', text: 'history, about, how it started' }
+        ];
+        function search(q) {
+          q = q.trim().toLowerCase();
+          results.innerHTML = '';
+          results.classList.remove('show');
+          if (!q) return;
+          var found = pages.filter(function (p) {
+            return (p.title + ' ' + p.text).toLowerCase().indexOf(q) !== -1;
+          });
+          if (!found.length) {
+            results.innerHTML = '<li class="no-match">No lessons match that — try “food” or “clothes”.</li>';
+          } else {
+            found.forEach(function (p) {
+              var li = document.createElement('li');
+              var a = document.createElement('a');
+              a.href = p.url;
+              a.textContent = p.title;
+              li.appendChild(a);
+              results.appendChild(li);
+            });
+          }
+          results.classList.add('show');
+        }
+        input.addEventListener('input', function () { search(input.value); });
+        document.addEventListener('click', function (e) {
+          if (!e.target.closest('.site-nav-search')) results.classList.remove('show');
         });
       })();
     </script>
