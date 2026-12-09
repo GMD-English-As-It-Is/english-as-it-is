@@ -311,3 +311,11 @@ The interactive version of this lesson — with picture flashcards, tap-to-liste
 https://muse.ai/s/world-lesson-4-workbook-xjxe6xmxzxcxwxr2xdx0/PjDePl0kWnwVNI4BESMZ5Qgnz9AKA49PNhFK8kId_FA
 
 Source: Lesson 4 — WORLD, Lane's English as a Second Language, Book 1, by Richard R. Lane, Ph.D. (78-page PDF supplied by the teacher, `lane-s-english-lane-s-esl-online-books_0_dgu9.pdf`).
+
+## Quick quiz — try it here
+
+Tap an answer. You get your score right away. For the full workbook with pictures and audio, see the link at the top of this lesson.
+
+<div class="lesson-quiz" data-questions='[{"q": "The capital of Japan is ___.", "options": ["Tokyo", "Paris"], "answer": 0, "why": "The capital of Japan is Tokyo."}, {"q": "Where is Tokyo? — Tokyo is in ___.", "options": ["Japan", "France"], "answer": 0, "why": "Tokyo is in Japan.", "audio": "audio/where-is-tokyo.mp3"}, {"q": "Texas is ___ Florida and California.", "options": ["between", "from"], "answer": 0, "why": "Texas is between Florida and California."}, {"q": "Today is Tuesday and yesterday ___ Monday.", "options": ["was", "were"], "answer": 0, "why": "Yesterday was Monday."}, {"q": "I ___ in Los Angeles yesterday.", "options": ["was", "were"], "answer": 0, "why": "I was."}, {"q": "They ___ from South America.", "options": ["was", "were"], "answer": 1, "why": "They were."}, {"q": "Many fish are in the ocean. ___ salt is in the ocean.", "options": ["Much", "Many"], "answer": 0, "why": "Salt cannot be counted: Much salt is in the ocean."}, {"q": "What time is it? — It is ___.", "options": ["6 o’clock", "6 o’clocks"], "answer": 0, "why": "It is 6 o’clock.", "audio": "audio/what-time-is-it.mp3"}, {"q": "The opposite of north is ___.", "options": ["south", "east"], "answer": 0, "why": "The opposite of north is south."}, {"q": "Is New York far from Los Angeles? — Yes, New York is ___ from Los Angeles.", "options": ["far", "close"], "answer": 0, "why": "Yes, New York is far from Los Angeles."}]'></div>
+
+<script src="../../assets/quiz.js"></script>
