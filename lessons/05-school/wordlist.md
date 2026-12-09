@@ -364,9 +364,7 @@ it is also used to show a general condition.
 
 ## Interactive workbook
 
-The interactive version of this lesson — with picture flashcards, tap-to-listen pronunciation, and 80 auto-graded questions — is the School Lesson 5 Workbook website:
-
-https://muse.ai/s/school-lesson-5-workbook-xga6xmxzzxuuszm/SklR_emH56yhX-8e0Bm9_07H2CBVUrNHhIABc8NXO9s
+The interactive version of this lesson — with picture flashcards, tap-to-listen pronunciation, and 80 auto-graded questions — is the [School Lesson 5 Workbook](https://muse.ai/s/school-lesson-5-workbook-xga6xmxzzxuuszm/SklR_emH56yhX-8e0Bm9_07H2CBVUrNHhIABc8NXO9s).
 
 Source: Lesson 5 — SCHOOL, Lane's English as a Second Language, Book 1, by Richard R. Lane, Ph.D. (78-page PDF supplied by the teacher, `lane-s-english-lane-s-esl-online-books_0_dgu9.pdf`).
 

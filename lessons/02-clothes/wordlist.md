@@ -264,9 +264,7 @@ my, your, his, her, its, our, their
 
 ## Interactive workbook
 
-The interactive version of this lesson — with picture flashcards, tap-to-listen pronunciation, and 74 auto-graded questions — is the Clothes Lesson 2 Workbook website:
-
-https://muse.ai/s/clothes-lesson-2-workbook-sf6xjgxlxpxfm2xw/EPp8vrZYefornaot9EgbtVP67L8I-ZMfnrXus0L-AQ0
+The interactive version of this lesson — with picture flashcards, tap-to-listen pronunciation, and 74 auto-graded questions — is the [Clothes Lesson 2 Workbook](https://muse.ai/s/clothes-lesson-2-workbook-sf6xjgxlxpxfm2xw/EPp8vrZYefornaot9EgbtVP67L8I-ZMfnrXus0L-AQ0).
 
 Source: Lesson 2 — CLOTHES, Lane's English as a Second Language, Book 1, by Richard R. Lane, Ph.D. (78-page PDF supplied by the teacher, `lane-s-english-lane-s-esl-online-books_0_dgu9.pdf`).
 

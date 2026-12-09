@@ -249,9 +249,7 @@ on normally has relation to a surface.
 
 ## Interactive workbook
 
-The interactive version of this lesson — with picture flashcards, tap-to-listen pronunciation, and 75 auto-graded questions — is the Food Lesson 3 Workbook website:
-
-https://muse.ai/s/food-lesson-3-workbook-ra6xmxzxa4xdxqpxx/NdXSL_n2Cza5c-vRJXJw6Z67xMaPi0sSPmqIwgKX7yo
+The interactive version of this lesson — with picture flashcards, tap-to-listen pronunciation, and 75 auto-graded questions — is the [Food Lesson 3 Workbook](https://muse.ai/s/food-lesson-3-workbook-ra6xmxzxa4xdxqpxx/NdXSL_n2Cza5c-vRJXJw6Z67xMaPi0sSPmqIwgKX7yo).
 
 Source: Lesson 3 — FOOD, Lane's English as a Second Language, Book 1, by Richard R. Lane, Ph.D. (78-page PDF supplied by the teacher, `lane-s-english-lane-s-esl-online-books_0_dgu9.pdf`).
 

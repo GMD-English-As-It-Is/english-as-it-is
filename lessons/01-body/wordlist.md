@@ -196,9 +196,7 @@ Answer with the body word from the word list.
 
 ## Interactive workbook
 
-The interactive version of this lesson — with picture flashcards, tap-to-listen pronunciation, and 66 auto-graded questions — is the Body Lesson 1 Workbook website:
-
-https://muse.ai/s/body-lesson-1-workbook-an6xixrx08mxhe4/Re3xdfT2mcEsJ_xmYCXiUlQWa-5crgI6H1_HupHBftE
+The interactive version of this lesson — with picture flashcards, tap-to-listen pronunciation, and 66 auto-graded questions — is the [Body Lesson 1 Workbook](https://muse.ai/s/body-lesson-1-workbook-an6xixrx08mxhe4/Re3xdfT2mcEsJ_xmYCXiUlQWa-5crgI6H1_HupHBftE).
 
 Source: Lesson 1 — BODY, 6-page PDF supplied by the teacher (`split_lesson1-Body_1_hutr.pdf`).
 
