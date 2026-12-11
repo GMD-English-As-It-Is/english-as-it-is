@@ -7,6 +7,12 @@ nav_order: 2
 
 # ESL Lesson 1 — BODY
 
+## Watch the video
+
+<video controls preload="metadata" width="100%" src="../../assets/videos/lesson-1-body.mp4"></video>
+
+*Watch first: the teacher walks through this whole lesson in Spanish — how to fill in the word list, the un / una rule, and the quiz.*
+
 ## Word list
 
 Put these words and sentences in your own language. Be an artist; make some pictures.
