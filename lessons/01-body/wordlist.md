@@ -9,7 +9,7 @@ nav_order: 2
 
 ## Watch the video
 
-<video controls preload="metadata" width="100%" src="../../assets/videos/lesson-1-body.mp4"></video>
+<video controls preload="metadata" width="100%" poster="../../assets/videos/lesson-1-body-poster.jpg" src="../../assets/videos/lesson-1-body.mp4"></video>
 
 *Watch first: the teacher walks through this whole lesson in Spanish — how to fill in the word list, the un / una rule, and the quiz.*
 
