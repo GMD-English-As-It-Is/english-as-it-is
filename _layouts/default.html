@@ -5,23 +5,23 @@
 
 {% seo %}
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#157878">
+    <meta name="theme-color" content="#0e7c66">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
     {% include head-custom.html %}
     <style>
       @font-face { font-family: 'Open Sans'; font-style: normal; font-weight: 300 800; font-display: swap; src: url('{{ '/assets/open-sans-latin.woff2' | relative_url }}') format('woff2'); }
-      .site-nav { background: #ffffff; border-bottom: 1px solid #dce6f0; }
+      .site-nav { background: #ffffff; border-bottom: 1px solid #d8e4de; }
       .site-nav-links { list-style: none; margin: 0 auto; padding: 0 5rem; max-width: 64rem; display: flex; flex-wrap: wrap; }
-      .site-nav-links li a { display: block; padding: 0.7rem 1rem; color: #157878; text-decoration: none; font-weight: 700; }
-      .site-nav-links li a:hover { background: #f3f6fa; text-decoration: underline; }
+      .site-nav-links li a { display: block; padding: 0.7rem 1rem; color: #0a5f4f; text-decoration: none; font-weight: 700; }
+      .site-nav-links li a:hover { background: #e2f2ec; text-decoration: underline; }
       .site-nav-search { margin-left: auto; position: relative; display: flex; align-items: center; padding: 0.35rem 0; }
-      .site-nav-search input { width: 220px; padding: 0.45rem 0.7rem; font-size: 0.95rem; border: 1px solid #dce6f0; border-radius: 6px; }
-      .site-nav-search-results { display: none; position: absolute; top: 100%; right: 0; width: 320px; max-width: 90vw; list-style: none; margin: 0; padding: 0.4rem 0; background: #ffffff; border: 1px solid #dce6f0; border-radius: 6px; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12); z-index: 20; }
+      .site-nav-search input { width: 220px; padding: 0.45rem 0.7rem; font-size: 0.95rem; border: 1px solid #d8e4de; border-radius: 6px; }
+      .site-nav-search-results { display: none; position: absolute; top: 100%; right: 0; width: 320px; max-width: 90vw; list-style: none; margin: 0; padding: 0.4rem 0; background: #ffffff; border: 1px solid #d8e4de; border-radius: 6px; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12); z-index: 20; }
       .site-nav-search-results.show { display: block; }
       .site-nav-search-results li a { padding: 0.5rem 0.9rem; }
-      .site-nav-search-results li.no-match { padding: 0.5rem 0.9rem; color: #606c71; }
-      .site-nav-toggle { display: none; width: 100%; padding: 0.7rem 1rem; background: #ffffff; border: none; border-bottom: 1px solid #dce6f0; color: #157878; font-size: 1rem; font-weight: 700; text-align: left; cursor: pointer; }
+      .site-nav-search-results li.no-match { padding: 0.5rem 0.9rem; color: #47635a; }
+      .site-nav-toggle { display: none; width: 100%; padding: 0.7rem 1rem; background: #ffffff; border: none; border-bottom: 1px solid #d8e4de; color: #0a5f4f; font-size: 1rem; font-weight: 700; text-align: left; cursor: pointer; }
       .main-content { padding-top: 1rem; }
       @media screen and (max-width: 64em) {
         .site-nav-links { padding: 0 3rem; }
@@ -34,6 +34,31 @@
         .site-nav-search input { width: 100%; }
         .site-nav-search-results { position: static; width: 100%; max-width: none; border: none; box-shadow: none; }
       }
+
+      /* Issue #5: match interactive workbook design (Body Lesson 1 Workbook palette/containers).
+         Fonts stay self-hosted Open Sans for speed; colors/containers/buttons match the workbooks. */
+      body { background: #f4f7f5; color: #1d2b26; }
+      .page-header { background-color: #0e7c66; background-image: linear-gradient(120deg, #0a5f4f, #0e7c66); }
+      .project-name, .project-tagline { color: #ffffff; }
+      .page-header .btn { background: #e8a13a; border: none; border-radius: 12px; color: #23180a; font-weight: 800; box-shadow: 0 2px 10px rgba(20, 50, 40, 0.07); }
+      .page-header .btn:hover { background: #d98f26; color: #23180a; }
+      .main-content { background: #ffffff; border: 2px solid #d8e4de; border-radius: 14px; box-shadow: 0 2px 10px rgba(20, 50, 40, 0.07); margin-top: 1.5rem; margin-bottom: 1.5rem; color: #1d2b26; }
+      .main-content h1, .main-content h2, .main-content h3, .main-content h4, .main-content h5, .main-content h6 { color: #0a5f4f; }
+      .main-content a { color: #0e7c66; }
+      .main-content a:hover { color: #0a5f4f; }
+      .main-content hr { background-color: #d8e4de; }
+      .main-content blockquote { background: #fdf1dc; border-left: 0.3rem solid #e8a13a; border-radius: 12px; color: #47635a; padding: 0.75rem 1rem; }
+      .main-content table th { background: #e2f2ec; border-color: #d8e4de; color: #0a5f4f; }
+      .main-content table td { border-color: #d8e4de; }
+      .main-content code { background: #f4f7f5; color: #0a5f4f; }
+      .main-content pre { background: #f4f7f5; border: 2px solid #d8e4de; border-radius: 12px; }
+      .main-content img, .main-content video { border-radius: 14px; }
+      .lesson-quiz { background: #f4f7f5; border: 2px solid #d8e4de; border-radius: 14px; box-shadow: 0 2px 10px rgba(20, 50, 40, 0.07); padding: 1rem 1.1rem; margin: 1rem 0; }
+      .lesson-quiz button { background: #ffffff; border: 2.5px solid #d8e4de; border-radius: 12px; color: #1d2b26; font: inherit; font-weight: 700; padding: 0.6rem 1.05rem; margin: 0.25rem; cursor: pointer; }
+      .lesson-quiz button:hover { border-color: #0e7c66; }
+      .site-footer { border-top: 2px solid #d8e4de; color: #47635a; }
+      .site-nav-search input { background: #f4f7f5; border-radius: 10px; color: #1d2b26; }
+      :focus-visible { outline: 3px solid #e8a13a; outline-offset: 2px; }
     </style>
   </head>
   <body>
