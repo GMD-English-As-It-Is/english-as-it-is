@@ -12,6 +12,8 @@ Free, self-paced ESL wordlist lessons. Learn by doing, like freeCodeCamp for Eng
 
 This project is named for my daughters, Galilea and Maria Jose — Galimari Digital. Aprender • Crear • Crecer.
 
+Two ways to learn — start with the free wordlists below, or follow the [12-lesson course](course/index.md) with a teacher.
+
 ## How it works
 
 - No long lectures.
@@ -102,6 +104,7 @@ english-as-it-is/
   LICENSE.md
   CODE_OF_CONDUCT.md
   HISTORY.md
+  course/            # 12-lesson course track + placement check
   lessons/
     01-body/
       wordlist.md
