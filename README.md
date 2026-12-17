@@ -37,7 +37,7 @@ Everything free stays free, forever. Membership adds live teaching and extras on
 
 Prices are in Mexican pesos for learners in Mexico. Outside Mexico, pay the equivalent in your currency.
 
-See [MEMBERSHIP.md](MEMBERSHIP.md) for everything included, or join on Ko-fi: https://ko-fi.com/gmdenglishasitis
+See [MEMBERSHIP.md](MEMBERSHIP.md) for everything included, or [join as a member on Ko-fi](https://ko-fi.com/gmdenglishasitis).
 
 ## Find Galimari Digital
 
