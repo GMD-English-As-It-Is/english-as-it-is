@@ -1,6 +1,8 @@
 # _config.yml — the whole change
 title: English as it is
 description: Free English lessons with audio and workbooks — ESL for beginners (A1–A2).
+url: https://gmdenglish-as-it-is.online
+baseurl: ""
 theme: jekyll-theme-cayman
 google_analytics: G-QVXN96W58G
 plugins:
