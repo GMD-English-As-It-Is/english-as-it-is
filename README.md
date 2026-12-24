@@ -16,6 +16,8 @@ Two ways to learn — start with the free wordlists below, or follow the [12-les
 
 ¿Empiezas desde cero? Sigue la [Semana de arranque de 7 días](semana-de-arranque.html) — un paso pequeño cada día, gratis y sin cuenta.
 
+¿Quieres ver lo nuevo? Revisa las [Novedades / Announcements](novedades.html) — actualizaciones del proyecto, de la más reciente a la más antigua.
+
 ## How it works
 
 - No long lectures.
