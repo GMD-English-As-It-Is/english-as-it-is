@@ -14,6 +14,8 @@ This project is named for my daughters, Galilea and Maria Jose — Galimari Digi
 
 Two ways to learn — start with the free wordlists below, or follow the [12-lesson course](course/index.md) with a teacher.
 
+¿Empiezas desde cero? Sigue la [Semana de arranque de 7 días](semana-de-arranque.html) — un paso pequeño cada día, gratis y sin cuenta.
+
 ## How it works
 
 - No long lectures.
