@@ -18,6 +18,8 @@ Two ways to learn — start with the free wordlists below, or follow the [12-les
 
 ¿Quieres ver lo nuevo? Revisa las [Novedades / Announcements](novedades.html) — actualizaciones del proyecto, de la más reciente a la más antigua.
 
+¿Quieres conocer a tu instructor? Lee [Sobre el instructor / About the instructor](about.html) — certificación TEFL de 120 horas incluida.
+
 ## How it works
 
 - No long lectures.
