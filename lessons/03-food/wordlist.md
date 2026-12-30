@@ -7,6 +7,8 @@ nav_order: 4
 
 # ESL Lesson 3 — FOOD
 
+![Lección 3: La comida / Food — a / some](../../assets/lesson-3-food.webp)
+
 ## Word list
 
 Put these words and sentences in your own language. Be an artist; make some pictures.
