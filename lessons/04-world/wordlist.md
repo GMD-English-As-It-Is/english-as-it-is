@@ -7,6 +7,8 @@ nav_order: 5
 
 # ESL Lesson 4 — WORLD
 
+![Lección 4: El mundo / World — close to / far from](../../assets/lesson-4-world.webp)
+
 ## Word list
 
 Put these words and sentences in your own language. Be an artist; make some pictures.
