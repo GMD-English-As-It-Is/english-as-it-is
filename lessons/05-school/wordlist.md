@@ -7,6 +7,8 @@ nav_order: 6
 
 # ESL Lesson 5 — SCHOOL
 
+![Lección 5: La escuela / School — was / am / will be](../../assets/lesson-5-school.webp)
+
 ## Word list
 
 Put these words and sentences in your own language. Be an artist; make some pictures.
