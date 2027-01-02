@@ -10,6 +10,8 @@ permalink: /
 
 Free, self-paced ESL wordlist lessons. Learn by doing, like freeCodeCamp for English.
 
+![Cartoon illustration of two young learners excited to learn English](assets/home-learners.webp)
+
 This project is named for my daughters, Galilea and Maria Jose — Galimari Digital. Aprender • Crear • Crecer.
 
 Two ways to learn — start with the free wordlists below, or follow the [12-lesson course](course/index.md) with a teacher.
